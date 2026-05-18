@@ -1,0 +1,7 @@
+{
+  "_comment": "Project-specific settings. Layers on top of global ~/.claude/settings.json",
+  "permissions": {
+    "allow": [],
+    "deny": []
+  }
+}

@@ -1,0 +1,16 @@
+/* ── TOKENS ──────────────────────────────────────────── */
+:root {
+  --cream:      #FFF8F0;
+  --caramel:    #D4956B;
+  --chocolate:  #7A3F2E;
+  --purple:     #CB6CE6;
+  --pink:       #E8B4C8;
+  --white:      #ffffff;
+  --text:       #3a1f14;
+
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body:    'DM Sans', system-ui, sans-serif;
+
+  --nav-h: 72px;
+  --bar-h: 40px;
+}
