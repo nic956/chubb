@@ -3,18 +3,20 @@ function initTabs() {
   const tabs = document.querySelectorAll('.product-tab');
   const cards = document.querySelectorAll('.product-card');
 
-  tabs.forEach(tab => {
-    tab.addEventListener('click', () => {
-      tabs.forEach(t => t.classList.remove('active'));
-      tab.classList.add('active');
-      const cat = tab.dataset.tab;
-      cards.forEach(card => {
-        card.classList.toggle('visible', card.dataset.cat === cat);
-      });
-    });
-  });
+  function activateTab(cat) {
+    tabs.forEach(t => t.classList.toggle('active', t.dataset.tab === cat));
+    cards.forEach(card => card.classList.toggle('visible', card.dataset.cat === cat));
+  }
 
-  if (tabs.length) tabs[0].click();
+  tabs.forEach(tab => tab.addEventListener('click', () => activateTab(tab.dataset.tab)));
+
+  if (tabs.length) activateTab(tabs[0].dataset.tab);
+
+  window.switchToBoxes = () => {
+    activateTab('boxes');
+    const section = document.getElementById('products');
+    if (section) section.scrollIntoView({ behavior: 'smooth' });
+  };
 }
 
 /* ── MOBILE NAV ──────────────────────────────────────── */
