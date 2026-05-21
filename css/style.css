@@ -194,6 +194,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .hero-badge {
   display: inline-flex;
+  align-self: flex-start;
   align-items: center;
   gap: 0.5rem;
   background: var(--purple);
@@ -208,6 +209,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 .hero-cta {
   display: inline-block;
+  align-self: flex-start;
   background: var(--cream);
   color: var(--chocolate);
   font-size: 0.88rem;
